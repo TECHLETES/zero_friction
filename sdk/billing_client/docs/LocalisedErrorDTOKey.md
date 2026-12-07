@@ -11,12 +11,12 @@ Name | Type | Description | Notes
 ```python
 from billing_client.models.localised_error_dto_key import LocalisedErrorDTOKey
 
-# TODO update the JSON string below
-json = "{}"
+# A string key is shown; integer keys are accepted too.
+json = '"UBL_VATNUMBER_REQUIRED_CUSTOMER"'
 # create an instance of LocalisedErrorDTOKey from a JSON string
 localised_error_dto_key_instance = LocalisedErrorDTOKey.from_json(json)
 # print the JSON string representation of the object
-print(LocalisedErrorDTOKey.to_json())
+print(localised_error_dto_key_instance.to_json())
 
 # convert the object into a dict
 localised_error_dto_key_dict = localised_error_dto_key_instance.to_dict()

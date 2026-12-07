@@ -180,6 +180,8 @@ mkdir -p "$stage_root/staged/sdk"
 docker cp "$container_id:/local/sdk/." "$stage_root/staged/sdk/"
 uv run python scripts/patch_api_version.py --root "$stage_root/staged"
 uv run python scripts/patch_api_version.py --root "$stage_root/staged" --check
+uv run python scripts/patch_billing_sdk_docs.py --root "$stage_root/staged"
+uv run python scripts/patch_billing_sdk_docs.py --root "$stage_root/staged" --check
 
 mkdir -p "$stage_root/previous-specs"
 specs_swapped=1
