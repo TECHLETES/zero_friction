@@ -65,7 +65,7 @@ class TestPagedResponseModelDTOOfIncomingMutationDTO(unittest.TestCase):
                             analyzed_at = datetime.datetime.strptime('2013-10-20 19:20:30.00', '%Y-%m-%d %H:%M:%S.%f'), ), 
                         errors = [
                             billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                                key = 56, 
+                                key = null,
                                 correlation_id = '', 
                                 message = '', 
                                 message_values = [

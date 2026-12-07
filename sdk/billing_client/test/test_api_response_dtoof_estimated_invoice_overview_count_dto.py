@@ -44,7 +44,7 @@ class TestApiResponseDTOOfEstimatedInvoiceOverviewCountDTO(unittest.TestCase):
                     overdue_advances = 56, ),
                 errors = [
                     billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                        key = 56, 
+                        key = null,
                         correlation_id = '', 
                         message = '', 
                         message_values = [

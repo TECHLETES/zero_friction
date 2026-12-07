@@ -37,7 +37,7 @@ class TestCommunicationProblemInfoDTO(unittest.TestCase):
             return CommunicationProblemInfoDTO(
                 communication_type = 'none',
                 failure_reason_code = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                    key = 56, 
+                    key = null,
                     correlation_id = '', 
                     message = '', 
                     message_values = [

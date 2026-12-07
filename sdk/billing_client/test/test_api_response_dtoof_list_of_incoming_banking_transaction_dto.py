@@ -67,7 +67,7 @@ class TestApiResponseDTOOfListOfIncomingBankingTransactionDTO(unittest.TestCase)
                         locked = True, 
                         errors = [
                             billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                                key = 56, 
+                                key = null,
                                 correlation_id = '', 
                                 message = '', 
                                 message_values = [
@@ -94,7 +94,7 @@ class TestApiResponseDTOOfListOfIncomingBankingTransactionDTO(unittest.TestCase)
                     ],
                 errors = [
                     billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                        key = 56, 
+                        key = null,
                         correlation_id = '', 
                         message = '', 
                         message_values = [

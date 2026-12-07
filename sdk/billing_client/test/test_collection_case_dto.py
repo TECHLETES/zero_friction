@@ -71,7 +71,7 @@ class TestCollectionCaseDTO(unittest.TestCase):
                         email_id = '', 
                         status = 'pending', 
                         failure_reason_code = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                            key = 56, 
+                            key = null,
                             correlation_id = '', 
                             message = '', 
                             message_values = [
@@ -104,7 +104,7 @@ class TestCollectionCaseDTO(unittest.TestCase):
                     email_id = '', 
                     status = 'pending', 
                     failure_reason_code = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                        key = 56, 
+                        key = null,
                         correlation_id = '', 
                         message = '', 
                         message_values = [
@@ -136,7 +136,7 @@ class TestCollectionCaseDTO(unittest.TestCase):
                     email_id = '', 
                     status = 'pending', 
                     failure_reason_code = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                        key = 56, 
+                        key = null,
                         correlation_id = '', 
                         message = '', 
                         message_values = [
@@ -196,7 +196,7 @@ class TestCollectionCaseDTO(unittest.TestCase):
                             ], )
                     ],
                 failure_reason_code = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                    key = 56, 
+                    key = null,
                     correlation_id = '', 
                     message = '', 
                     message_values = [

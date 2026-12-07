@@ -66,7 +66,7 @@ class TestApiResponseDTOOfCustomerBankAccountDTO(unittest.TestCase):
                     is_read_only = True, ),
                 errors = [
                     billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                        key = 56, 
+                        key = null,
                         correlation_id = '', 
                         message = '', 
                         message_values = [
