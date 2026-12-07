@@ -801,6 +801,7 @@ Class | Method | HTTP request | Description
  - [Level](docs/Level.md)
  - [LocalisationLevel](docs/LocalisationLevel.md)
  - [LocalisedErrorDTO](docs/LocalisedErrorDTO.md)
+ - [LocalisedErrorDTOKey](docs/LocalisedErrorDTOKey.md)
  - [LocalisedErrorDTOMessageValue](docs/LocalisedErrorDTOMessageValue.md)
  - [LocalisedSystemMessageDTO](docs/LocalisedSystemMessageDTO.md)
  - [LocalisedSystemMessageDtoValue](docs/LocalisedSystemMessageDtoValue.md)

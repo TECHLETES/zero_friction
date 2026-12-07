@@ -62507,7 +62507,9 @@ components:
       type: object
       properties:
         key:
-          $ref: '#/components/schemas/ErrorCode'
+          oneOf:
+            - $ref: '#/components/schemas/ErrorCode'
+            - type: string
         correlationId:
           type: string
         message:

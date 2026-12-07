@@ -72,7 +72,7 @@ class TestPagedResponseModelDTOOfCollectionCaseDTO(unittest.TestCase):
                                 document_id = '', 
                                 email_id = '', 
                                 failure_reason_code = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                                    key = 56, 
+                                    key = null,
                                     correlation_id = '', 
                                     message = '', 
                                     message_values = [
@@ -146,7 +146,6 @@ class TestPagedResponseModelDTOOfCollectionCaseDTO(unittest.TestCase):
                                     ], )
                             ], 
                         failure_reason_code = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                            key = 56, 
                             correlation_id = '', 
                             message = '', ), 
                         organisation_id = '', 
