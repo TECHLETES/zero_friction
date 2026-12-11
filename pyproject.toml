@@ -1,10 +1,8 @@
 [build-system]
 requires = [
-  "setuptools>=69; python_version < '3.10'",
-  "setuptools>=84.1.0; python_version >= '3.10'",
+  "setuptools>=84.1.0",
   "wheel",
-  "pip>=26.0,<27.0.0; python_version < '3.10'",
-  "pip>=26.2,<27.0.0; python_version >= '3.10'",
+  "pip>=26.2,<27.0.0",
   "uv>=0.9.25,<1.0.0",
 ]
 build-backend = "setuptools.build_meta"
@@ -14,7 +12,7 @@ name = "zero-friction"
 version = "0.1.0"
 description = "Unified Python SDK for the Zero Friction APIs."
 readme = "README.md"
-requires-python = ">=3.9,<4.0"
+requires-python = ">=3.11,<4.0"
 keywords = ["python", "sdk", "zero friction", "api client"]
 authors = [
   { name = "Dominic Istha", email = "dominic@techletes.ai" },
@@ -29,21 +27,18 @@ classifiers = [
   "Intended Audience :: Developers",
   "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
 ]
 dependencies = [
   "pandas>=2.2.0,<3.0.0",
-  "python-dotenv>=1.0.0,<2.0.0; python_version < '3.10'",
-  "python-dotenv>=1.2.2,<2.0.0; python_version >= '3.10'",
+  "python-dotenv>=1.2.2,<2.0.0",
   "ratelimit>=2.2.1,<3.0.0",
   "pydantic>=2",
   "python-dateutil>=2.8.2",
-  "requests>=2.32.4,<3.0.0; python_version < '3.10'",
-  "requests>=2.33.0,<3.0.0; python_version >= '3.10'",
+  "requests>=2.33.0,<3.0.0",
   "typing-extensions>=4.7.1",
-  "urllib3>=2.6.3,<3.0.0; python_version < '3.10'",
-  "urllib3>=2.8.0,<3.0.0; python_version >= '3.10'",
+  "urllib3>=2.8.0,<3.0.0",
 ]
 
 [dependency-groups]
@@ -206,6 +201,3 @@ constraint-dependencies = [
   "tornado>=6.6.1",
   "virtualenv>=21.14.10",
 ]
-
-[tool.uv.dependency-groups]
-dev = { requires-python = ">=3.11" }
