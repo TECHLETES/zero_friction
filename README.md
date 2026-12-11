@@ -23,7 +23,9 @@ uv add "zero-friction @ git+https://github.com/TECHLETES/zero_friction.git@v1"
 The generated client import packages are included in `zero-friction`; do not
 install the standalone `*_client` distributions separately.
 
-For repository development, use the supported uv workflow:
+The patched versions of `requests`, `urllib3`, and `python-dotenv` require Python 3.10 or later.
+
+For repository development, use Python 3.11 or later with uv. The devcontainer and CI use Python 3.12.
 
 ```bash
 uv sync
