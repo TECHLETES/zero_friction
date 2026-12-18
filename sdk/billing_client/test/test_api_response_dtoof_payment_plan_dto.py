@@ -72,7 +72,7 @@ class TestApiResponseDTOOfPaymentPlanDTO(unittest.TestCase):
                     latest_communication_problem = billing_client.models.communication_problem_info_dto.CommunicationProblemInfoDTO(
                         communication_type = 'none', 
                         failure_reason_code = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                            key = 56, 
+                            key = null,
                             correlation_id = '', 
                             message = '', 
                             message_values = [
@@ -160,7 +160,7 @@ class TestApiResponseDTOOfPaymentPlanDTO(unittest.TestCase):
                     is_read_only = True, ),
                 errors = [
                     billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                        key = 56, 
+                        key = null,
                         correlation_id = '', 
                         message = '', 
                         message_values = [

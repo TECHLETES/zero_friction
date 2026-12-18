@@ -35,7 +35,7 @@ class TestLocalisedErrorDTO(unittest.TestCase):
         model = LocalisedErrorDTO()
         if include_optional:
             return LocalisedErrorDTO(
-                key = 56,
+                key = None,
                 correlation_id = '',
                 message = '',
                 message_values = [

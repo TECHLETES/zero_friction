@@ -38,7 +38,7 @@ class TestInvoiceUBLValidationErrorDTO(unittest.TestCase):
                 originator_type = 'none',
                 originator_id = '',
                 message = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                    key = 56, 
+                    key = null,
                     correlation_id = '', 
                     message_values = [
                         billing_client.models.localised_error_dto_message_value.LocalisedErrorDTOMessageValue(

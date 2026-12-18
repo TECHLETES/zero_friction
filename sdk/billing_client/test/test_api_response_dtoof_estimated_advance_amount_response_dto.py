@@ -42,7 +42,7 @@ class TestApiResponseDTOOfEstimatedAdvanceAmountResponseDTO(unittest.TestCase):
                     estimation_failed_reason = 'na', ),
                 errors = [
                     billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                        key = 56, 
+                        key = null,
                         correlation_id = '', 
                         message = '', 
                         message_values = [

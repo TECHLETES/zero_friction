@@ -46,7 +46,7 @@ class TestApiResponseDTOOfPspRefundEligibilityDTO(unittest.TestCase):
                     provider_external_payment_id = '', ),
                 errors = [
                     billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                        key = 56, 
+                        key = null,
                         correlation_id = '', 
                         message = '', 
                         message_values = [

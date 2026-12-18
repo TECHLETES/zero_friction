@@ -38,7 +38,7 @@ class TestInvoiceUBLValidationErrorResponseDTO(unittest.TestCase):
                 general_errors = [
                     billing_client.models.invoice_ubl_validation_general_error_dto.InvoiceUBLValidationGeneralErrorDTO(
                         error_message = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                            key = 56, 
+                            key = null,
                             correlation_id = '', 
                             message = '', 
                             message_values = [
@@ -55,7 +55,7 @@ class TestInvoiceUBLValidationErrorResponseDTO(unittest.TestCase):
                         error_subject = 'none', 
                         error_subject_id = '', 
                         error_message = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                            key = 56, 
+                            key = null,
                             correlation_id = '', 
                             message = '', 
                             message_values = [
