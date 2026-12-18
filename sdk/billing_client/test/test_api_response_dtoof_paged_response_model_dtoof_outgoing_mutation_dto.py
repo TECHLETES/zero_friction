@@ -66,7 +66,7 @@ class TestApiResponseDTOOfPagedResponseModelDTOOfOutgoingMutationDTO(unittest.Te
                             status = 'created', 
                             errors = [
                                 billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                                    key = 56, 
+                                    key = null,
                                     correlation_id = '', 
                                     message = '', 
                                     message_values = [
@@ -106,7 +106,7 @@ class TestApiResponseDTOOfPagedResponseModelDTOOfOutgoingMutationDTO(unittest.Te
                         ], ),
                 errors = [
                     billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                        key = 56, 
+                        key = null,
                         correlation_id = '', 
                         message = '', 
                         message_values = [

@@ -352,6 +352,7 @@ billing_client/models/latest_customer_transactions_response_dto.py
 billing_client/models/level.py
 billing_client/models/localisation_level.py
 billing_client/models/localised_error_dto.py
+billing_client/models/localised_error_dto_key.py
 billing_client/models/localised_error_dto_message_value.py
 billing_client/models/localised_system_message_dto.py
 billing_client/models/localised_system_message_dto_value.py
@@ -882,6 +883,7 @@ docs/LatestCustomerTransactionsResponseDTO.md
 docs/Level.md
 docs/LocalisationLevel.md
 docs/LocalisedErrorDTO.md
+docs/LocalisedErrorDTOKey.md
 docs/LocalisedErrorDTOMessageValue.md
 docs/LocalisedSystemMessageDTO.md
 docs/LocalisedSystemMessageDtoValue.md
@@ -1417,6 +1419,7 @@ test/test_latest_customer_transactions_response_dto.py
 test/test_level.py
 test/test_localisation_level.py
 test/test_localised_error_dto.py
+test/test_localised_error_dto_key.py
 test/test_localised_error_dto_message_value.py
 test/test_localised_system_message_dto.py
 test/test_localised_system_message_dto_value.py

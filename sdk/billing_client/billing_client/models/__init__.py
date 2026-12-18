@@ -354,6 +354,7 @@ from billing_client.models.latest_customer_transactions_response_dto import Late
 from billing_client.models.level import Level
 from billing_client.models.localisation_level import LocalisationLevel
 from billing_client.models.localised_error_dto import LocalisedErrorDTO
+from billing_client.models.localised_error_dto_key import LocalisedErrorDTOKey
 from billing_client.models.localised_error_dto_message_value import LocalisedErrorDTOMessageValue
 from billing_client.models.localised_system_message_dto import LocalisedSystemMessageDTO
 from billing_client.models.localised_system_message_dto_value import LocalisedSystemMessageDtoValue

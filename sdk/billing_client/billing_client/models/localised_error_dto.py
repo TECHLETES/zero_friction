@@ -17,8 +17,9 @@ import pprint
 import re  # noqa: F401
 import json
 
-from pydantic import BaseModel, ConfigDict, Field, StrictInt, StrictStr
+from pydantic import BaseModel, ConfigDict, Field, StrictStr
 from typing import Any, ClassVar, Dict, List, Optional
+from billing_client.models.localised_error_dto_key import LocalisedErrorDTOKey
 from billing_client.models.localised_error_dto_message_value import LocalisedErrorDTOMessageValue
 from typing import Optional, Set
 from typing_extensions import Self
@@ -27,7 +28,7 @@ class LocalisedErrorDTO(BaseModel):
     """
     LocalisedErrorDTO
     """ # noqa: E501
-    key: Optional[StrictInt] = None
+    key: Optional[LocalisedErrorDTOKey] = None
     correlation_id: Optional[StrictStr] = Field(default=None, alias="correlationId")
     message: Optional[StrictStr] = None
     message_values: Optional[List[LocalisedErrorDTOMessageValue]] = Field(default=None, alias="messageValues")
@@ -72,6 +73,9 @@ class LocalisedErrorDTO(BaseModel):
             exclude=excluded_fields,
             exclude_none=True,
         )
+        # override the default output from pydantic by calling `to_dict()` of key
+        if self.key:
+            _dict['key'] = self.key.to_dict()
         # override the default output from pydantic by calling `to_dict()` of each item in message_values (list)
         _items = []
         if self.message_values:
@@ -91,7 +95,7 @@ class LocalisedErrorDTO(BaseModel):
             return cls.model_validate(obj)
 
         _obj = cls.model_validate({
-            "key": obj.get("key"),
+            "key": LocalisedErrorDTOKey.from_dict(obj["key"]) if obj.get("key") is not None else None,
             "correlationId": obj.get("correlationId"),
             "message": obj.get("message"),
             "messageValues": [LocalisedErrorDTOMessageValue.from_dict(_item) for _item in obj["messageValues"]] if obj.get("messageValues") is not None else None

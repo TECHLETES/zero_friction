@@ -187,7 +187,7 @@ class TestPagedResponseModelDTOOfInvoiceDTO(unittest.TestCase):
                             payment_reference = '', ), 
                         sent = 'notsent', 
                         failure_reason_code = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                            key = 56, 
+                            key = null,
                             correlation_id = '', 
                             message = '', 
                             message_values = [
@@ -218,7 +218,6 @@ class TestPagedResponseModelDTOOfInvoiceDTO(unittest.TestCase):
                                     originator_type = 'none', 
                                     originator_id = '', 
                                     message = billing_client.models.localised_error_dto.LocalisedErrorDTO(
-                                        key = 56, 
                                         correlation_id = '', ), )
                                 ], 
                             attachment_id = '', 
